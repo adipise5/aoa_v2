@@ -1,0 +1,14 @@
+{
+    "idf.espIdfPath": "${env:IDF_PATH}",
+    "idf.toolsPath": "${env:HOME}/.espressif",
+    "idf.port": "/dev/ttyUSB0",
+    "idf.flashType": "UART",
+    "C_Cpp.default.compilerPath": "${env:HOME}/.espressif/tools/xtensa-esp32-elf/*/xtensa-esp32-elf/bin/xtensa-esp32-elf-gcc",
+    "C_Cpp.default.includePath": [
+        "${workspaceFolder}/**",
+        "${env:IDF_PATH}/components/**"
+    ],
+    "files.associations": {
+        "*.h": "c"
+    }
+}

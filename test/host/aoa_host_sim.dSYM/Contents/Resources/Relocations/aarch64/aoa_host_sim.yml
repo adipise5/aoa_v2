@@ -1,0 +1,5 @@
+---
+triple:          'arm64-apple-darwin'
+binary-path:     '/Users/aditya/Desktop/1 2 /SES/aoa_controller/test/host/aoa_host_sim'
+relocations:     []
+...
